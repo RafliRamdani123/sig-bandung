@@ -1,0 +1,8 @@
+geopandas
+folium
+pandas
+matplotlib
+numpy
+requests
+jupyter
+notebook
